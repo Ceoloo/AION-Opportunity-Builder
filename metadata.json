@@ -1,0 +1,6 @@
+{
+  "name": "CEO LOO Opportunity Builder",
+  "description": "Mobile-first lead magnet helping young entrepreneurs and creators generate personalized AI-enabled business blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
